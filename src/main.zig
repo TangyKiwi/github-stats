@@ -32,8 +32,8 @@ fn logFn(
     }
 }
 
-const embedded_overview_template = @embedFile("templates/overview.svg");
-const embedded_languages_template = @embedFile("templates/languages.svg");
+const embedded_overview_template = @embedFile("templates/custom_overview.svg");
+const embedded_languages_template = @embedFile("templates/custom_languages.svg");
 
 const Args = struct {
     access_token: ?[]const u8 = null,
